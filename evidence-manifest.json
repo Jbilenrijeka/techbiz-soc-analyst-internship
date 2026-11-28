@@ -1,0 +1,58 @@
+[
+  {
+    "task": 1,
+    "original_filename": "Josip_Bilen_Task_1_SOC.pdf",
+    "repository_path": "tasks/task-01-soc-fundamentals/evidence/report.pdf",
+    "sha256": "ee3bebbfc754e6887ece255c1c29d94e8b38b512851f9237ef911259c117f230",
+    "publication_note": "Public copy: student identifier removed; source report retained in private archive."
+  },
+  {
+    "task": 2,
+    "original_filename": "Josip_Bilen_Task_2_Networking.pdf",
+    "repository_path": "tasks/task-02-networking-basics/evidence/report.pdf",
+    "sha256": "35ad964fd5d3b2f8a1826e8b2f84120615a7e0a28c59134ca7fca214a9415b63",
+    "publication_note": "Public copy: student identifier removed; source report retained in private archive."
+  },
+  {
+    "task": 3,
+    "original_filename": "Josip_Bilen_Task_3_Main_Report.pdf",
+    "repository_path": "tasks/task-03-virtual-lab-setup/evidence/report.pdf",
+    "sha256": "0f1817d2cecb5478f6dc8921b6b762f7aa69bf0d3c46ffcb64d07965f8fd9ea7",
+    "publication_note": "Public copy: student identifier removed; source report retained in private archive."
+  },
+  {
+    "task": 4,
+    "original_filename": "Josip_Bilen_Task_4_Linux_Logs_Report.pdf",
+    "repository_path": "tasks/task-04-linux-logs/evidence/report.pdf",
+    "sha256": "36eac546dc525b61bb90caa42499540f70244362623e91828d4599981d5a7c37",
+    "publication_note": "Public copy: student identifier removed; source report retained in private archive."
+  },
+  {
+    "task": 5,
+    "original_filename": "Josip_Bilen_Task_5_Windows_Log_Analysis_Report.pdf",
+    "repository_path": "tasks/task-05-windows-event-logs/evidence/report.pdf",
+    "sha256": "c93a4fc71c2615c3bff525fbd5e09a4bd584fc115d42e113e7999085ad985c4a",
+    "publication_note": "Public copy: student identifier removed; source report retained in private archive."
+  },
+  {
+    "task": 6,
+    "original_filename": "Task Report - Understanding Logs & Log Analysis Basics.pdf",
+    "repository_path": "tasks/task-06-log-analysis-basics/evidence/report.pdf",
+    "sha256": "48ad52e9dfcbf6d1421d8e42c81ad8582cddf93302e4e5aa28dbf32d064fc0bf",
+    "publication_note": "Public copy: student identifier removed; original supplied report retained separately."
+  },
+  {
+    "task": 7,
+    "original_filename": "Josip_Bilen_Threats_Report_2026-11-26.pdf",
+    "repository_path": "tasks/task-07-malware-and-common-attacks/evidence/report.pdf",
+    "sha256": "f9b48e2b19d26f94008851ef4b445c5bae0feafc1be90acc3376775951a4162a",
+    "publication_note": "Public copy: student identifier removed; source report retained in private archive."
+  },
+  {
+    "task": 8,
+    "original_filename": "Josip_Bilen_Task_8_Cyber_Kill_Chain_MITRE.pdf",
+    "repository_path": "tasks/task-08-kill-chain-and-mitre-attack/evidence/report.pdf",
+    "sha256": "4e74014498b25cc566eed17711bcec19a378a6e38dac10c9e506ed673bee3913",
+    "publication_note": "Public copy: student identifier removed; source report retained in private archive."
+  }
+]

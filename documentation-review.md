@@ -1,0 +1,24 @@
+# Documentation review
+
+Review prepared: 28 November 2026. All eight titles were checked against a saved assignment listing supplied earlier by the student. That listing contains expanded instructions for Tasks 1–3 and titles for later tasks; it is a historical snapshot, not a current live Academy check.
+
+| Task | Confirmed title | Available evidence | Documentation status | Limits or missing information |
+| --- | --- | --- | --- | --- |
+| 01 | Cyber Security Intro + What is a SOC? | Report PDF with embedded screenshots | Documented from report | No local investigation claimed; room completion does not establish independent mastery. |
+| 02 | Networking Basics for Defenders | Report PDF with embedded screenshots | Documented from report | Separate raw traceroute output not included. |
+| 03 | Lab Setup — VirtualBox + Kali/Ubuntu + Windows VM | Report PDF with embedded screenshots | Documented from report | Separate Windows ping capture not embedded; recorded Windows result is a report transcription. |
+| 04 | Linux Basics + Log Files (/var/log) | Report PDF with embedded screenshots | Documented from report | Raw journal/export files unavailable; later answers partly assisted; VM timezone unverified. |
+| 05 | Windows Logs & Event Viewer (Event IDs) | Report PDF with embedded screenshots | Documented from report | Raw EVTX unavailable; selected target account and full application error not visible; identifier inconsistency in source. |
+| 06 | Understanding Logs & Log Analysis Basics | Two-page report with room completion screenshots | Documented from report | Illustrative logs only; no raw web/application/database logs; HTTP 500 and client headers require corroboration. |
+| 07 | Malware Types & Common Attacks | Report PDF with embedded screenshots | Documented from report | Expanded assignment requirements unavailable; reused room evidence does not establish compliance. |
+| 08 | Cyber Kill Chain + MITRE ATT&CK Intro | Written report; hypothetical mapping | Documented from report | Expanded requirements and any required room proof unavailable; no practical execution claimed. |
+
+## Review method
+
+Eight source PDFs were read, and embedded completion evidence and selected practical screenshots were visually reviewed. Public PDF copies have the student identifier removed; their hashes are recorded in the manifest. Original source reports remain in the private archive. New Markdown summaries were derived from those materials; no lab commands were rerun and no new incident evidence was generated. Hashes identify the copies included here and do not establish authenticity of the original captures.
+
+The saved listing records mentor grades for Tasks 1 and 2, but this portfolio does not generalize that result to later tasks or claim that the overall internship is complete. No certificate or professional employment is claimed. Current deadlines and grading requirements are intentionally not inferred from the old snapshot.
+
+## Updating this review
+
+Task 6 was added after its report was supplied on 28 November 2026. Its README qualifies the source report's overly certain interpretation of HTTP 500 and User-Agent values. For Tasks 7 and 8, check current expanded assignment requirements before claiming full assignment compliance. Add current submission confirmations only when available; distinguish them from proof of the technical work itself.

@@ -1,0 +1,25 @@
+# Learning log
+
+This is a retrospective summary derived from the included reports, not a daily activity tracker. Dates below are report dates where explicitly stated; they do not claim dates of independent verification or mentor approval.
+
+| Task | Recorded date | What I learned | Evidence limit |
+| --- | --- | --- | --- |
+| 01 | Not assigned here | Distinguish security principles and SOC responsibilities | Theory and guided rooms |
+| 02 | 14 November 2026 | DNS resolution and a connection are separate; an unanswered traceroute probe does not prove an outage | Short diagnostics and a written traceroute observation |
+| 03 | 16 November 2026 | Temporary interface changes differ from saved profiles | ICMP reachability at test time |
+| 04 | Practical: 18 November; report: 20 November 2026 | Check logging configuration and group messages from the same attempt | Some guided answers assisted; no raw log archive |
+| 05 | 21 November 2026 | Interpret logon type, status codes and context before labeling an attack | Photographs, not raw EVTX |
+| 06 | Unverified | No learning claims assigned pending task-specific evidence | Report not located |
+| 07 | 26 November 2026 | Detection signs require correlation; encryption does not establish exfiltration | Illustrative signals, no malware execution |
+| 08 | 27 November 2026 | Separate tactics, techniques, C2 and objectives | Hypothetical mapping, no attack execution |
+
+## Next documentation steps
+
+- Add the missing Task 6 source materials.
+- Confirm expanded assignment requirements where absent.
+- Preserve available raw logs in future exercises with timezone and acquisition context.
+- Continue adding numbered task folders using the template.
+
+## Task 06 — Log interpretation
+
+Reviewed log sources, Apache fields, illustrative suspicious HTTP requests and baselines. HTTP status and client-controlled headers require corroboration; illustrative requests are not live incident evidence.
