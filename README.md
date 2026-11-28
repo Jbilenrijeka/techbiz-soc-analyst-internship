@@ -1,0 +1,65 @@
+# TechBiz Academy — SOC Analyst Internship Portfolio
+
+Personal student portfolio by **Josip Bilen** · [GitHub: Jbilenrijeka](https://github.com/Jbilenrijeka)
+
+I am documenting my learning during the TechBiz Academy SOC Analyst Internship, with a focus on skills relevant to Junior SOC Analyst and entry-level cybersecurity roles: interpreting logs, validating alerts, understanding networks and operating systems, and writing clear findings with evidence and limitations.
+
+This repository contains educational work from my own virtual lab, guided TryHackMe exercises and conceptual study. It is my personal portfolio, not an official Academy repository, a professional employment record or a certificate of internship completion.
+
+## Task index
+
+| Task | Confirmed topic | Portfolio status | Work type |
+| --- | --- | --- | --- |
+| 01 | [Cyber Security Intro + What is a SOC?](tasks/task-01-soc-fundamentals/README.md) | Documented from report | Theory and guided training |
+| 02 | [Networking Basics for Defenders](tasks/task-02-networking-basics/README.md) | Documented from report | Local diagnostics and guided training |
+| 03 | [Lab Setup — VirtualBox + Kali/Ubuntu + Windows VM](tasks/task-03-virtual-lab-setup/README.md) | Documented from report | Own lab and guided training |
+| 04 | [Linux Basics + Log Files (/var/log)](tasks/task-04-linux-logs/README.md) | Documented from report | Controlled own-lab tests and guided training |
+| 05 | [Windows Logs & Event Viewer (Event IDs)](tasks/task-05-windows-event-logs/README.md) | Documented from report | Own-lab event review and guided training |
+| 06 | [Understanding Logs & Log Analysis Basics](tasks/task-06-log-analysis-basics/README.md) | Documented from report | Theory, illustrative log analysis and guided training |
+| 07 | [Malware Types & Common Attacks](tasks/task-07-malware-and-common-attacks/README.md) | Documented from report | Theory and illustrative scenarios |
+| 08 | [Cyber Kill Chain + MITRE ATT&CK Intro](tasks/task-08-kill-chain-and-mitre-attack/README.md) | Documented from report | Theory and hypothetical mapping |
+
+“Documented from report” means that a source report was reviewed and is included. It does not assert mentor acceptance or completion of every current assignment requirement. Reports for all eight tasks are now included. The evidence review was prepared on 28 November 2026.
+
+## Practical skills supported by the materials
+
+- **Network diagnostics:** Windows ICMP tests and interpretation of incomplete traceroute output (Task 2).
+- **Virtual lab configuration:** VirtualBox internal networking, static IPv4 addressing, adapter identification and NetworkManager persistence troubleshooting (Task 3).
+- **Linux log analysis:** journal queries, text exports, case-insensitive searching and live observation of controlled authentication failures (Task 4).
+- **Guided log collection:** rsyslog service checks and an sshd collection rule in a training environment (Task 4).
+- **Windows event review:** Event Viewer filtering and contextual interpretation of failed interactive logons, service logons, DNS timeouts and an application error (Task 5).
+- **Web log interpretation:** Apache request fields, suspicious query patterns and limitations of HTTP status and client-supplied headers (Task 6).
+- **Analyst writing:** separating observations from hypotheses, stating limitations and identifying follow-up and escalation conditions (Tasks 4–5).
+
+Tools evidenced in these tasks include VirtualBox, Windows CMD, Event Viewer, Linux Bash, NetworkManager, journalctl, grep, head, cat, tail, su, SSH, nano, systemctl and rsyslog. They are learning tools used within the scope described in each task. Malware triage examples, Cyber Kill Chain mapping and ATT&CK concepts are documented as study, not live incident handling.
+
+## TryHackMe completion evidence
+
+| Room | Associated task | Evidence |
+| --- | --- | --- |
+| [Security Principles](https://tryhackme.com/room/securityprinciples) | [01](tasks/task-01-soc-fundamentals/README.md), reused in 07 | Task 1 report, page 5: final 100% |
+| [Pentesting Fundamentals](https://tryhackme.com/room/pentestingfundamentals) | [01](tasks/task-01-soc-fundamentals/README.md), reused in 07 | Task 1 report, page 5: final 100% |
+| [What is Networking?](https://tryhackme.com/room/whatisnetworking) | [02](tasks/task-02-networking-basics/README.md) | Task 2 report, page 3: all five task rows checked |
+| [Introductory Networking](https://tryhackme.com/room/introtonetworking) | [02](tasks/task-02-networking-basics/README.md) | Task 2 report, page 3: 100% banner |
+| [DNS in Detail](https://tryhackme.com/room/dnsindetail) | [02](tasks/task-02-networking-basics/README.md) | Task 2 report, page 4: banner and completed checklist |
+| [Windows Fundamentals 1](https://tryhackme.com/room/windowsfundamentals1xbx) | [03](tasks/task-03-virtual-lab-setup/README.md), reused in 05 | Task 3 report, page 3: 100% |
+| [Linux Fundamentals Part 1](https://tryhackme.com/room/linuxfundamentalspart1) | [04](tasks/task-04-linux-logs/README.md) | Task 4 report, page 6: 100% |
+| [Intro to Logs](https://tryhackme.com/room/introtologs) | [04](tasks/task-04-linux-logs/README.md) | Task 4 report, page 7: 100% |
+| Investigating Windows | [05](tasks/task-05-windows-event-logs/README.md) | Task 5 report, page 10: 100%; original room URL not verified in supplied sources |
+
+Repeated evidence is not counted as a new room completion. Some later Task 4 answers were walkthrough-assisted; completion does not imply independent reproduction of every exercise. This table records historical evidence, not current room availability or access tiers.
+
+## Lab environment
+
+The documented lab reused Kali Linux and Windows 11 VMs in Oracle VirtualBox. The internal network **soc-lab** used **192.168.77.0/24**, with Kali at **192.168.77.10** and Windows at **192.168.77.20**. Both guests also had NAT and Host-only adapters. No default gateway was configured on the internal interface. Connectivity tests were successful at the time recorded in Task 3; this is not a live environment status check.
+
+Hands-on exercises took place in my own or authorized training environments. Controlled test events are identified as such. Hypothetical scenarios and illustrative detection signals are explicitly separated from observed events. This repository contains no malware samples or executable attack tooling.
+
+## Evidence and continued learning
+
+- [Evidence review and documentation gaps](documentation-review.md)
+- [Learning log](learning-log.md)
+- [Template for future tasks](task-template.md)
+- [Source integrity manifest](evidence-manifest.json)
+
+Public copies of the reports are included under each task's evidence directory, with the student identifier removed. They are historical student submissions; the task READMEs make their scope and limitations easier to review. Future tasks will use the same numbered structure and will enter the index only with an accurate work type and evidence status.
