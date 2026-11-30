@@ -9,13 +9,13 @@ This is a retrospective summary derived from the included reports, not a daily a
 | 03 | 16 November 2026 | Temporary interface changes differ from saved profiles | ICMP reachability at test time |
 | 04 | Practical: 18 November; report: 20 November 2026 | Check logging configuration and group messages from the same attempt | Some guided answers assisted; no raw log archive |
 | 05 | 21 November 2026 | Interpret logon type, status codes and context before labeling an attack | Photographs, not raw EVTX |
-| 06 | Unverified | No learning claims assigned pending task-specific evidence | Report not located |
+| 06 | 23 November 2026 | Interpret Apache fields and validate suspicious query patterns | Illustrative logs; no raw application or database evidence |
 | 07 | 26 November 2026 | Detection signs require correlation; encryption does not establish exfiltration | Illustrative signals, no malware execution |
 | 08 | 27 November 2026 | Separate tactics, techniques, C2 and objectives | Hypothetical mapping, no attack execution |
+| 09 | 30 November 2026 | Isolate traffic, inspect HTTP fields and follow a TCP stream; cleartext visibility does not establish compromise | Six photographs; no raw PCAP independently reprocessed |
 
 ## Next documentation steps
 
-- Add the missing Task 6 source materials.
 - Confirm expanded assignment requirements where absent.
 - Preserve available raw logs in future exercises with timezone and acquisition context.
 - Continue adding numbered task folders using the template.

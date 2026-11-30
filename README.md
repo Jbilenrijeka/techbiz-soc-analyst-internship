@@ -18,8 +18,9 @@ This repository contains educational work from my own virtual lab, guided TryHac
 | 06 | [Understanding Logs & Log Analysis Basics](tasks/task-06-log-analysis-basics/README.md) | Documented from report | Theory, illustrative log analysis and guided training |
 | 07 | [Malware Types & Common Attacks](tasks/task-07-malware-and-common-attacks/README.md) | Documented from report | Theory and illustrative scenarios |
 | 08 | [Cyber Kill Chain + MITRE ATT&CK Intro](tasks/task-08-kill-chain-and-mitre-attack/README.md) | Documented from report | Theory and hypothetical mapping |
+| 09 | [Network Traffic Analysis — Wireshark Basics](tasks/task-09-wireshark-basics/README.md) | Documented from report | Own-lab packet capture and guided training |
 
-“Documented from report” means that a source report was reviewed and is included. It does not assert mentor acceptance or completion of every current assignment requirement. Reports for all eight tasks are now included. The evidence review was prepared on 28 November 2026.
+“Documented from report” means that a source report was reviewed and is included. It does not assert mentor acceptance or completion of every current assignment requirement. Reports for Tasks 1–9 are included. The initial evidence review was prepared on 28 November 2026; Task 9 was added on 30 November 2026.
 
 ## Practical skills supported by the materials
 
@@ -29,9 +30,10 @@ This repository contains educational work from my own virtual lab, guided TryHac
 - **Guided log collection:** rsyslog service checks and an sshd collection rule in a training environment (Task 4).
 - **Windows event review:** Event Viewer filtering and contextual interpretation of failed interactive logons, service logons, DNS timeouts and an application error (Task 5).
 - **Web log interpretation:** Apache request fields, suspicious query patterns and limitations of HTTP status and client-supplied headers (Task 6).
+- **Packet analysis:** Wireshark capture, DNS/HTTP/IP display filters, packet-layer inspection and Follow TCP Stream (Task 9).
 - **Analyst writing:** separating observations from hypotheses, stating limitations and identifying follow-up and escalation conditions (Tasks 4–5).
 
-Tools evidenced in these tasks include VirtualBox, Windows CMD, Event Viewer, Linux Bash, NetworkManager, journalctl, grep, head, cat, tail, su, SSH, nano, systemctl and rsyslog. They are learning tools used within the scope described in each task. Malware triage examples, Cyber Kill Chain mapping and ATT&CK concepts are documented as study, not live incident handling.
+Tools evidenced in these tasks include Wireshark, Firefox, VirtualBox, Windows CMD, Event Viewer, Linux Bash, NetworkManager, journalctl, grep, head, cat, tail, su, SSH, nano, systemctl and rsyslog. They are learning tools used within the scope described in each task. Malware triage examples, Cyber Kill Chain mapping and ATT&CK concepts are documented as study, not live incident handling.
 
 ## TryHackMe completion evidence
 
@@ -46,6 +48,8 @@ Tools evidenced in these tasks include VirtualBox, Windows CMD, Event Viewer, Li
 | [Linux Fundamentals Part 1](https://tryhackme.com/room/linuxfundamentalspart1) | [04](tasks/task-04-linux-logs/README.md) | Task 4 report, page 6: 100% |
 | [Intro to Logs](https://tryhackme.com/room/introtologs) | [04](tasks/task-04-linux-logs/README.md) | Task 4 report, page 7: 100% |
 | Investigating Windows | [05](tasks/task-05-windows-event-logs/README.md) | Task 5 report, page 10: 100%; original room URL not verified in supplied sources |
+| [Traffic Analysis Essentials](https://tryhackme.com/room/trafficanalysisessentials) | [09](tasks/task-09-wireshark-basics/README.md) | Task 9 report, page 5: 100% |
+| [Network Traffic Basics](https://tryhackme.com/room/networktrafficbasics) | [09](tasks/task-09-wireshark-basics/README.md) | Task 9 report, page 5: 100% |
 
 Repeated evidence is not counted as a new room completion. Some later Task 4 answers were walkthrough-assisted; completion does not imply independent reproduction of every exercise. This table records historical evidence, not current room availability or access tiers.
 

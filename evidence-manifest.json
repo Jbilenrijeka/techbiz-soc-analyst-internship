@@ -54,5 +54,12 @@
     "repository_path": "tasks/task-08-kill-chain-and-mitre-attack/evidence/report.pdf",
     "sha256": "4e74014498b25cc566eed17711bcec19a378a6e38dac10c9e506ed673bee3913",
     "publication_note": "Public copy: student identifier removed; source report retained in private archive."
+  },
+  {
+    "task": 9,
+    "original_filename": "Josip_Bilen_Task_9_Wireshark_Report.pdf",
+    "repository_path": "tasks/task-09-wireshark-basics/evidence/report.pdf",
+    "sha256": "d5d2f5cf1daa81be13fdf8b0a22a55543fd1b104acb67fe442f66abf479c2f39",
+    "publication_note": "Public copy: student identifier removed; source report retained separately."
   }
 ]

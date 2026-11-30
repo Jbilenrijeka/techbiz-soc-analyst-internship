@@ -1,6 +1,6 @@
 # Documentation review
 
-Review prepared: 28 November 2026. All eight titles were checked against a saved assignment listing supplied earlier by the student. That listing contains expanded instructions for Tasks 1–3 and titles for later tasks; it is a historical snapshot, not a current live Academy check.
+Initial review: 28 November 2026. Updated for Task 9: 30 November 2026. All eight titles were checked against a saved assignment listing supplied earlier by the student. That listing contains expanded instructions for Tasks 1–3 and titles for later tasks; it is a historical snapshot, not a current live Academy check.
 
 | Task | Confirmed title | Available evidence | Documentation status | Limits or missing information |
 | --- | --- | --- | --- | --- |
@@ -12,13 +12,16 @@ Review prepared: 28 November 2026. All eight titles were checked against a saved
 | 06 | Understanding Logs & Log Analysis Basics | Two-page report with room completion screenshots | Documented from report | Illustrative logs only; no raw web/application/database logs; HTTP 500 and client headers require corroboration. |
 | 07 | Malware Types & Common Attacks | Report PDF with embedded screenshots | Documented from report | Expanded assignment requirements unavailable; reused room evidence does not establish compliance. |
 | 08 | Cyber Kill Chain + MITRE ATT&CK Intro | Written report; hypothetical mapping | Documented from report | Expanded requirements and any required room proof unavailable; no practical execution claimed. |
+| 09 | Network Traffic Analysis — Wireshark Basics | Five-page report with six photographs, including two room completions | Documented from report | No raw PCAP; selected exchange only; no visible password or confirmed compromise. |
 
 ## Review method
 
-Eight source PDFs were read, and embedded completion evidence and selected practical screenshots were visually reviewed. Public PDF copies have the student identifier removed; their hashes are recorded in the manifest. Original source reports remain in the private archive. New Markdown summaries were derived from those materials; no lab commands were rerun and no new incident evidence was generated. Hashes identify the copies included here and do not establish authenticity of the original captures.
+Nine source PDFs were read, and embedded completion evidence and selected practical screenshots were visually reviewed. Public PDF copies have the student identifier removed; their hashes are recorded in the manifest. Original source reports remain in the private archive. New Markdown summaries were derived from those materials; no lab commands were rerun and no new incident evidence was generated. Hashes identify the copies included here and do not establish authenticity of the original captures.
 
 The saved listing records mentor grades for Tasks 1 and 2, but this portfolio does not generalize that result to later tasks or claim that the overall internship is complete. No certificate or professional employment is claimed. Current deadlines and grading requirements are intentionally not inferred from the old snapshot.
 
 ## Updating this review
 
 Task 6 was added after its report was supplied on 28 November 2026. Its README qualifies the source report's overly certain interpretation of HTTP 500 and User-Agent values. For Tasks 7 and 8, check current expanded assignment requirements before claiming full assignment compliance. Add current submission confirmations only when available; distinguish them from proof of the technical work itself.
+
+Task 9 was checked against the supplied assignment description and the report. The packet views, stream and completion photographs support the documented scope; the report does not demonstrate plaintext credential exposure. No new capture was taken during portfolio preparation.
