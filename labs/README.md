@@ -1,0 +1,11 @@
+# TechBiz Security Academy — Practice Labs
+Authorized, simulated cybersecurity exercises documented in English. Public portfolio notes omit passwords, hashes and challenge flags.
+
+| Lab | Status |
+|---|---|
+| [01 — Kali Linux Fundamentals](01-kali-linux/) | Completed (learner reported) |
+| [02 — Network Recon & SMB Enumeration](02-network-recon-smb/) | Completed (learner reported) |
+| [03 — Web Enumeration & Hidden Content](03-web-enumeration/) | 10/10 |
+| [04 — SQL Injection](04-sql-injection/) | 10/10 |
+
+Each report separates observed results from reference methodology and includes defensive SOC takeaways. Full terminal transcripts were not available for every step.
