@@ -63,6 +63,8 @@ Hands-on exercises took place in my own or authorized training environments. Con
 
 [TechBiz Security Academy practice labs](labs/README.md) document separate simulated exercises. [Lab 15 — Linux Privilege Escalation](labs/15-linux-privilege-escalation/README.md) covers confirmed enumeration and reviewed hardening advice; root access and lab completion remain unconfirmed.
 
+Additional internship practice reports: [Cross-Site Scripting — Filters & Bypasses](labs/05-cross-site-scripting/README.md) (completed in the simulator) and [Password Cracking — Hashes and Wordlists](labs/password-cracking/README.md) (two results confirmed; remaining objective unverified). Both are guided simulations with defensive lessons and evidence limits.
+
 ## Evidence and continued learning
 
 - [Evidence review and documentation gaps](documentation-review.md)
