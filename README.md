@@ -59,6 +59,10 @@ The documented lab reused Kali Linux and Windows 11 VMs in Oracle VirtualBox. Th
 
 Hands-on exercises took place in my own or authorized training environments. Controlled test events are identified as such. Hypothetical scenarios and illustrative detection signals are explicitly separated from observed events. This repository contains no malware samples or executable attack tooling.
 
+## Additional practice labs
+
+[TechBiz Security Academy practice labs](labs/README.md) document separate simulated exercises. [Lab 15 — Linux Privilege Escalation](labs/15-linux-privilege-escalation/README.md) covers confirmed enumeration and reviewed hardening advice; root access and lab completion remain unconfirmed.
+
 ## Evidence and continued learning
 
 - [Evidence review and documentation gaps](documentation-review.md)

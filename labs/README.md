@@ -7,5 +7,6 @@ Authorized, simulated cybersecurity exercises documented in English. Public port
 | [02 — Network Recon & SMB Enumeration](02-network-recon-smb/) | Completed (learner reported) |
 | [03 — Web Enumeration & Hidden Content](03-web-enumeration/) | 10/10 |
 | [04 — SQL Injection](04-sql-injection/) | 10/10 |
+| [15 — Linux Privilege Escalation](15-linux-privilege-escalation/) | In progress — enumeration and hardening advice documented; root access unconfirmed |
 
 Each report separates observed results from reference methodology and includes defensive SOC takeaways. Full terminal transcripts were not available for every step.
