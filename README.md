@@ -19,8 +19,9 @@ This repository contains educational work from my own virtual lab, guided TryHac
 | 07 | [Malware Types & Common Attacks](tasks/task-07-malware-and-common-attacks/README.md) | Documented from report | Theory and illustrative scenarios |
 | 08 | [Cyber Kill Chain + MITRE ATT&CK Intro](tasks/task-08-kill-chain-and-mitre-attack/README.md) | Documented from report | Theory and hypothetical mapping |
 | 09 | [Network Traffic Analysis — Wireshark Basics](tasks/task-09-wireshark-basics/README.md) | Documented from report | Own-lab packet capture and guided training |
+| 10 | [What is SIEM? + Install Wazuh](tasks/task-10-siem-wazuh/README.md) | Documented from report | Own-lab SIEM installation and guided training |
 
-“Documented from report” means that a source report was reviewed and is included. It does not assert mentor acceptance or completion of every current assignment requirement. Reports for Tasks 1–9 are included. The initial evidence review was prepared on 28 November 2026; Task 9 was added on 30 November 2026.
+“Documented from report” means that a source report was reviewed and is included. It does not assert mentor acceptance or completion of every current assignment requirement. Reports for Tasks 1–10 are included. The initial evidence review was prepared on 28 November 2026; Task 9 was added on 30 November 2026, and Task 10 on 3 December 2026.
 
 ## Practical skills supported by the materials
 
@@ -30,6 +31,7 @@ This repository contains educational work from my own virtual lab, guided TryHac
 - **Guided log collection:** rsyslog service checks and an sshd collection rule in a training environment (Task 4).
 - **Windows event review:** Event Viewer filtering and contextual interpretation of failed interactive logons, service logons, DNS timeouts and an application error (Task 5).
 - **Web log interpretation:** Apache request fields, suspicious query patterns and limitations of HTTP status and client-supplied headers (Task 6).
+- **SIEM deployment:** Wazuh all-in-one installation on Ubuntu Server, SSH administration, LVM storage expansion and dashboard validation (Task 10).
 - **Packet analysis:** Wireshark capture, DNS/HTTP/IP display filters, packet-layer inspection and Follow TCP Stream (Task 9).
 - **Analyst writing:** separating observations from hypotheses, stating limitations and identifying follow-up and escalation conditions (Tasks 4–5).
 
@@ -51,11 +53,15 @@ Tools evidenced in these tasks include Wireshark, Firefox, VirtualBox, Windows C
 | [Traffic Analysis Essentials](https://tryhackme.com/room/trafficanalysisessentials) | [09](tasks/task-09-wireshark-basics/README.md) | Task 9 report, page 5: 100% |
 | [Network Traffic Basics](https://tryhackme.com/room/networktrafficbasics) | [09](tasks/task-09-wireshark-basics/README.md) | Task 9 report, page 5: 100% |
 
+| [Introduction to SIEM](https://tryhackme.com/room/introtosiem) | [10](tasks/task-10-siem-wazuh/README.md) | Task 10 report, page 5: 100% banner |
+
 Repeated evidence is not counted as a new room completion. Some later Task 4 answers were walkthrough-assisted; completion does not imply independent reproduction of every exercise. This table records historical evidence, not current room availability or access tiers.
 
 ## Lab environment
 
 The documented lab reused Kali Linux and Windows 11 VMs in Oracle VirtualBox. The internal network **soc-lab** used **192.168.77.0/24**, with Kali at **192.168.77.10** and Windows at **192.168.77.20**. Both guests also had NAT and Host-only adapters. No default gateway was configured on the internal interface. Connectivity tests were successful at the time recorded in Task 3; this is not a live environment status check.
+
+For Task 10, the Ubuntu Server VM was reinstalled with Ubuntu 24.04.5 LTS and assigned 4096 MB RAM. The root filesystem was expanded to approximately 54 GB. Wazuh 4.14.11 was installed and the dashboard accessed from Windows over HTTPS. No endpoint agents were registered in the captured Task 10 dashboard; the earlier networking description above is historical.
 
 Hands-on exercises took place in my own or authorized training environments. Controlled test events are identified as such. Hypothetical scenarios and illustrative detection signals are explicitly separated from observed events. This repository contains no malware samples or executable attack tooling.
 
