@@ -68,5 +68,12 @@
     "repository_path": "tasks/task-10-siem-wazuh/evidence/report.pdf",
     "sha256": "7ce16610186c677ecfa126c0c018ea27684a7f5bea7fcc0c45af8104ae851413",
     "publication_note": "Public copy: student identifier removed; installation password permanently redacted in the original screenshot; source submission retained separately."
+  },
+  {
+    "task": 11,
+    "original_filename": "Josip_Bilen_Task_11_Final_Report.pdf",
+    "repository_path": "tasks/task-11-siem-log-ingestion/evidence/report.pdf",
+    "sha256": "e6c3ecda2b3844b1c880b4d6e0e34c5844e90ab2d737f7cf6244561874cb9603",
+    "publication_note": "Public copy: student identifier removed. Source report already redacts agent authentication fields. Original final report retained separately."
   }
 ]
