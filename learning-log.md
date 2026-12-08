@@ -14,6 +14,8 @@ This is a retrospective summary derived from the included reports, not a daily a
 | 08 | 27 November 2026 | Separate tactics, techniques, C2 and objectives | Hypothetical mapping, no attack execution |
 | 09 | 30 November 2026 | Isolate traffic, inspect HTTP fields and follow a TCP stream; cleartext visibility does not establish compromise | Six photographs; no raw PCAP independently reprocessed |
 
+| 12 | 8 December 2026 | Convert searches into dashboard panels and distinguish a live correlation alert from synthetic troubleshooting output | Positive test only; no threshold-boundary tests or notification delivery; terminal details are report-based |
+
 ## Next documentation steps
 
 - Confirm expanded assignment requirements where absent.

@@ -75,5 +75,12 @@
     "repository_path": "tasks/task-11-siem-log-ingestion/evidence/report.pdf",
     "sha256": "e6c3ecda2b3844b1c880b4d6e0e34c5844e90ab2d737f7cf6244561874cb9603",
     "publication_note": "Public copy: student identifier removed. Source report already redacts agent authentication fields. Original final report retained separately."
+  },
+  {
+    "task": 12,
+    "original_filename": "Josip_Bilen_Task_12_Full_Report(1).pdf",
+    "repository_path": "tasks/task-12-siem-dashboards-alerts/evidence/report.pdf",
+    "sha256": "5e7302b867e530615bc41e997196228d12e83b63abd5e9d71e7f2de64ffb6a5d",
+    "publication_note": "Public copy: student identifier permanently removed from report text and footers. Original supplied report retained separately."
   }
 ]

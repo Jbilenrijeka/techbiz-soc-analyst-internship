@@ -21,11 +21,13 @@ This repository contains educational work from my own virtual lab, guided TryHac
 | 09 | [Network Traffic Analysis — Wireshark Basics](tasks/task-09-wireshark-basics/README.md) | Documented from report | Own-lab packet capture and guided training |
 | 10 | [What is SIEM? + Install Wazuh](tasks/task-10-siem-wazuh/README.md) | Documented from report | Own-lab SIEM installation and guided training |
 | 11 | [Ingest Logs into SIEM + Basic Searches](tasks/task-11-siem-log-ingestion/README.md) | Documented from report | Controlled Windows event, Wazuh searches and guided training |
+| 12 | [SIEM Dashboards & Alerts](tasks/task-12-siem-dashboards-alerts/README.md) | Documented from report | Two-panel Wazuh dashboard and controlled correlation-alert test |
 
-“Documented from report” means that a source report was reviewed and is included. It does not assert mentor acceptance or completion of every current assignment requirement. Reports for Tasks 1–11 are included. The initial evidence review was prepared on 28 November 2026; Task 9 was added on 30 November 2026, Task 10 on 3 December 2026, and Task 11 on 5 December 2026.
+“Documented from report” means that a source report was reviewed and is included. It does not assert mentor acceptance or completion of every current assignment requirement. Reports for Tasks 1–12 are included. The initial evidence review was prepared on 28 November 2026; Task 9 was added on 30 November 2026, Task 10 on 3 December 2026, Task 11 on 5 December 2026, and Task 12 on 8 December 2026.
 
 ## Practical skills supported by the materials
 
+- **Dashboards and alert validation:** two-panel Windows authentication dashboard, a local Wazuh correlation rule and a live alert from controlled failed authentication attempts (Task 12).
 - **Network diagnostics:** Windows ICMP tests and interpretation of incomplete traceroute output (Task 2).
 - **Virtual lab configuration:** VirtualBox internal networking, static IPv4 addressing, adapter identification and NetworkManager persistence troubleshooting (Task 3).
 - **Linux log analysis:** journal queries, text exports, case-insensitive searching and live observation of controlled authentication failures (Task 4).
@@ -54,7 +56,6 @@ Tools evidenced in these tasks include Wireshark, Firefox, VirtualBox, Windows C
 | Investigating Windows | [05](tasks/task-05-windows-event-logs/README.md) | Task 5 report, page 10: 100%; original room URL not verified in supplied sources |
 | [Traffic Analysis Essentials](https://tryhackme.com/room/trafficanalysisessentials) | [09](tasks/task-09-wireshark-basics/README.md) | Task 9 report, page 5: 100% |
 | [Network Traffic Basics](https://tryhackme.com/room/networktrafficbasics) | [09](tasks/task-09-wireshark-basics/README.md) | Task 9 report, page 5: 100% |
-
 | [Introduction to SIEM](https://tryhackme.com/room/introtosiem) | [10](tasks/task-10-siem-wazuh/README.md) | Task 10 report, page 5: 100% banner |
 
 Repeated evidence is not counted as a new room completion. Some later Task 4 answers were walkthrough-assisted; completion does not imply independent reproduction of every exercise. This table records historical evidence, not current room availability or access tiers.
@@ -66,6 +67,8 @@ The documented lab reused Kali Linux and Windows 11 VMs in Oracle VirtualBox. Th
 For Task 10, the Ubuntu Server VM was reinstalled with Ubuntu 24.04.5 LTS and assigned 4096 MB RAM. The root filesystem was expanded to approximately 54 GB. Wazuh 4.14.11 was installed and the dashboard accessed from Windows over HTTPS. No endpoint agents were registered in the captured Task 10 dashboard; the earlier networking description above is historical.
 
 Task 11 documents the Windows host agent ASUSwin11 (001) collecting Security events. A controlled Event ID 4625 was correlated with Wazuh rule 60122. Three captured searches returned 1, 13 and 7 matching alerts in their respective 24-hour windows; these are alert counts, not counts of unique sign-ins.
+
+Task 12 reuses this Wazuh lab to visualize failed and successful Windows logons and inspect a triggered level-10 correlation alert. The positive test is documented; exact threshold boundaries and notification delivery were not tested.
 
 Hands-on exercises took place in my own or authorized training environments. Controlled test events are identified as such. Hypothetical scenarios and illustrative detection signals are explicitly separated from observed events. This repository contains no malware samples or executable attack tooling.
 

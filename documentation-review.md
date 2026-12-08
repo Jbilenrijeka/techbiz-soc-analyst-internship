@@ -25,3 +25,11 @@ The saved listing records mentor grades for Tasks 1 and 2, but this portfolio do
 Task 6 was added after its report was supplied on 28 November 2026. Its README qualifies the source report's overly certain interpretation of HTTP 500 and User-Agent values. For Tasks 7 and 8, check current expanded assignment requirements before claiming full assignment compliance. Add current submission confirmations only when available; distinguish them from proof of the technical work itself.
 
 Task 9 was checked against the supplied assignment description and the report. The packet views, stream and completion photographs support the documented scope; the report does not demonstrate plaintext credential exposure. No new capture was taken during portfolio preparation.
+
+## Task 12 evidence review - 8 December 2026
+
+**Confirmed title:** SIEM Dashboards & Alerts, from the supplied Week 4 Task 12 card.
+
+The nine-page report and all seven distinct embedded screenshots were reviewed. They document a saved two-panel dashboard, local rule 100101 configuration and a live level-10 alert. The earlier synthetic Ruleset Test matched rule 1002 and is recorded as troubleshooting, not successful validation. Test-generation and service-check terminal details are report-based observations without attached terminal captures. Negative threshold/window tests and notification delivery were not demonstrated.
+
+Introduction to SIEM completion is supported by historical evidence in Tasks 10 and 11; no new completion capture appears in Task 12. The activity date is 8 December 2026, after the card's 7 December deadline. Publication does not establish timely Academy submission, acceptance or a grade. Public PDF redaction removes the student identifier; no new lab commands were executed during documentation.
