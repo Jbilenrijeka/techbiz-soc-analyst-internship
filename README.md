@@ -22,11 +22,13 @@ This repository contains educational work from my own virtual lab, guided TryHac
 | 10 | [What is SIEM? + Install Wazuh](tasks/task-10-siem-wazuh/README.md) | Documented from report | Own-lab SIEM installation and guided training |
 | 11 | [Ingest Logs into SIEM + Basic Searches](tasks/task-11-siem-log-ingestion/README.md) | Documented from report | Controlled Windows event, Wazuh searches and guided training |
 | 12 | [SIEM Dashboards & Alerts](tasks/task-12-siem-dashboards-alerts/README.md) | Documented from report | Two-panel Wazuh dashboard and controlled correlation-alert test |
+| 13 | [Phishing Email Analysis](tasks/task-13-phishing-email-analysis/README.md) | Documented from report | Training-email analysis, historical URL-report review and guided training |
 
-“Documented from report” means that a source report was reviewed and is included. It does not assert mentor acceptance or completion of every current assignment requirement. Reports for Tasks 1–12 are included. The initial evidence review was prepared on 28 November 2026; Task 9 was added on 30 November 2026, Task 10 on 3 December 2026, Task 11 on 5 December 2026, and Task 12 on 8 December 2026.
+“Documented from report” means that a source report was reviewed and is included. It does not assert mentor acceptance or completion of every current assignment requirement. Reports for Tasks 1–13 are included. The initial evidence review was prepared on 28 November 2026; Task 9 was added on 30 November 2026, Task 10 on 3 December 2026, Task 11 on 5 December 2026, Task 12 on 8 December 2026, and Task 13 on 9 December 2026.
 
 ## Practical skills supported by the materials
 
+- **Phishing triage:** examining a training email's sender identity, recorded SPF/DKIM/DMARC results and HTML lure; extracting defanged indicators and assessing historical VirusTotal findings (Task 13).
 - **Dashboards and alert validation:** two-panel Windows authentication dashboard, a local Wazuh correlation rule and a live alert from controlled failed authentication attempts (Task 12).
 - **Network diagnostics:** Windows ICMP tests and interpretation of incomplete traceroute output (Task 2).
 - **Virtual lab configuration:** VirtualBox internal networking, static IPv4 addressing, adapter identification and NetworkManager persistence troubleshooting (Task 3).
@@ -39,7 +41,7 @@ This repository contains educational work from my own virtual lab, guided TryHac
 - **Packet analysis:** Wireshark capture, DNS/HTTP/IP display filters, packet-layer inspection and Follow TCP Stream (Task 9).
 - **Analyst writing:** separating observations from hypotheses, stating limitations and identifying follow-up and escalation conditions (Tasks 4–5).
 
-Tools evidenced in these tasks include Wireshark, Firefox, VirtualBox, Windows CMD, Event Viewer, Linux Bash, NetworkManager, journalctl, grep, head, cat, tail, su, SSH, nano, systemctl and rsyslog. They are learning tools used within the scope described in each task. Malware triage examples, Cyber Kill Chain mapping and ATT&CK concepts are documented as study, not live incident handling.
+Tools evidenced in these tasks include GitHub source-text viewing, VirusTotal report review, Wireshark, Firefox, VirtualBox, Windows CMD, Event Viewer, Linux Bash, NetworkManager, journalctl, grep, head, cat, tail, su, SSH, nano, systemctl and rsyslog. They are learning tools used within the scope described in each task. Malware triage examples, Cyber Kill Chain mapping and ATT&CK concepts are documented as study, not live incident handling.
 
 ## TryHackMe completion evidence
 
@@ -57,6 +59,7 @@ Tools evidenced in these tasks include Wireshark, Firefox, VirtualBox, Windows C
 | [Traffic Analysis Essentials](https://tryhackme.com/room/trafficanalysisessentials) | [09](tasks/task-09-wireshark-basics/README.md) | Task 9 report, page 5: 100% |
 | [Network Traffic Basics](https://tryhackme.com/room/networktrafficbasics) | [09](tasks/task-09-wireshark-basics/README.md) | Task 9 report, page 5: 100% |
 | [Introduction to SIEM](https://tryhackme.com/room/introtosiem) | [10](tasks/task-10-siem-wazuh/README.md) | Task 10 report, page 5: 100% banner |
+| [Phishing Analysis Fundamentals](https://tryhackme.com/room/phishingemails1tryoe) | [13](tasks/task-13-phishing-email-analysis/README.md) | Task 13 report, page 8 (E5): Room completed: 100% |
 
 Repeated evidence is not counted as a new room completion. Some later Task 4 answers were walkthrough-assisted; completion does not imply independent reproduction of every exercise. This table records historical evidence, not current room availability or access tiers.
 

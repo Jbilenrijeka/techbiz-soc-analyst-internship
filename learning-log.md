@@ -13,8 +13,8 @@ This is a retrospective summary derived from the included reports, not a daily a
 | 07 | 26 November 2026 | Detection signs require correlation; encryption does not establish exfiltration | Illustrative signals, no malware execution |
 | 08 | 27 November 2026 | Separate tactics, techniques, C2 and objectives | Hypothetical mapping, no attack execution |
 | 09 | 30 November 2026 | Isolate traffic, inspect HTTP fields and follow a TCP stream; cleartext visibility does not establish compromise | Six photographs; no raw PCAP independently reprocessed |
-
 | 12 | 8 December 2026 | Convert searches into dashboard panels and distinguish a live correlation alert from synthetic troubleshooting output | Positive test only; no threshold-boundary tests or notification delivery; terminal details are report-based |
+| 13 | Report: 9 December; practical evidence: 8-9 December 2026 | Combine sender, authentication and content findings; interpret historical URL intelligence and distinguish phishing from proven compromise | Five screenshots and guided room completion; no independent full-email parsing, current URL scan or verified downstream payload |
 
 ## Next documentation steps
 

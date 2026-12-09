@@ -33,3 +33,11 @@ Task 9 was checked against the supplied assignment description and the report. T
 The nine-page report and all seven distinct embedded screenshots were reviewed. They document a saved two-panel dashboard, local rule 100101 configuration and a live level-10 alert. The earlier synthetic Ruleset Test matched rule 1002 and is recorded as troubleshooting, not successful validation. Test-generation and service-check terminal details are report-based observations without attached terminal captures. Negative threshold/window tests and notification delivery were not demonstrated.
 
 Introduction to SIEM completion is supported by historical evidence in Tasks 10 and 11; no new completion capture appears in Task 12. The activity date is 8 December 2026, after the card's 7 December deadline. Publication does not establish timely Academy submission, acceptance or a grade. Public PDF redaction removes the student identifier; no new lab commands were executed during documentation.
+
+## Task 13 evidence review - 9 December 2026
+
+**Confirmed report title:** Phishing Email Analysis, Week 5 Task 13. The full current assignment card was not supplied in this publication request.
+
+The eight-page report and five embedded screenshots document inspection of a public training email, recorded SPF/DKIM/DMARC failures, a financial lure, historical VirusTotal findings and Phishing Analysis Fundamentals at 100% completion. The required room URL is visible in E5. The public sample is separate from the TryHackMe room.
+
+The 3 / 93 detections refer to the displayed 24 October 2026 report. The TinyURL intermediary and reCAPTCHA report header do not establish a final malicious payload or real-user compromise. Original-message parsing, attachment execution, new sandbox detonation and incident response actions are not evidenced. Current assignment acceptance and grading remain unverified. The public PDF removes the student identifier; no live links from the suspicious message were followed during portfolio preparation.

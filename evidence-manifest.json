@@ -82,5 +82,12 @@
     "repository_path": "tasks/task-12-siem-dashboards-alerts/evidence/report.pdf",
     "sha256": "5e7302b867e530615bc41e997196228d12e83b63abd5e9d71e7f2de64ffb6a5d",
     "publication_note": "Public copy: student identifier permanently removed from report text and footers. Original supplied report retained separately."
+  },
+  {
+    "task": 13,
+    "original_filename": "Josip_Bilen_Task_13_Phishing_Email_Analysis.pdf",
+    "repository_path": "tasks/task-13-phishing-email-analysis/evidence/report.pdf",
+    "sha256": "dca59bc07b373a0a2580fb9a8740f6ef2e01363e281ccf16a0aade1a949081a4",
+    "publication_note": "Public copy: student identifier permanently removed from report text and footers. Original supplied report retained separately."
   }
 ]
