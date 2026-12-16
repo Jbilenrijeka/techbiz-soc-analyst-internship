@@ -23,11 +23,16 @@ This repository contains educational work from my own virtual lab, guided TryHac
 | 11 | [Ingest Logs into SIEM + Basic Searches](tasks/task-11-siem-log-ingestion/README.md) | Documented from report | Controlled Windows event, Wazuh searches and guided training |
 | 12 | [SIEM Dashboards & Alerts](tasks/task-12-siem-dashboards-alerts/README.md) | Documented from report | Two-panel Wazuh dashboard and controlled correlation-alert test |
 | 13 | [Phishing Email Analysis](tasks/task-13-phishing-email-analysis/README.md) | Documented from report | Training-email analysis, historical URL-report review and guided training |
+| 14 | [Threat Intelligence & IOCs](tasks/task-14-threat-intelligence-iocs/README.md) | Documented from report | IP and file-hash reputation lookups and guided training |
+| 15 | [Incident Detection](tasks/task-15-incident-detection/README.md) | Documented from report | Wazuh authentication-event investigation and guided training |
+| 16 | [Incident Response Process](tasks/task-16-incident-response/README.md) | Documented from report | Tabletop malware-response scenario and guided training |
 
-“Documented from report” means that a source report was reviewed and is included. It does not assert mentor acceptance or completion of every current assignment requirement. Reports for Tasks 1–13 are included. The initial evidence review was prepared on 28 November 2026; Task 9 was added on 30 November 2026, Task 10 on 3 December 2026, Task 11 on 5 December 2026, Task 12 on 8 December 2026, and Task 13 on 9 December 2026.
+“Documented from report” means that a source report was reviewed and is included. It does not assert mentor acceptance or completion of every current assignment requirement. Reports for Tasks 1–16 are included. The initial evidence review was prepared on 28 November 2026; Task 9 was added on 30 November 2026, Task 10 on 3 December 2026, Task 11 on 5 December 2026, Task 12 on 8 December 2026, Task 13 on 9 December 2026, and Tasks 14–16 on 16 December 2026.
 
 ## Practical skills supported by the materials
 
+- **Threat-intelligence review:** IP reputation in AbuseIPDB, file-hash reports in VirusTotal and interpretation of confidence, shared infrastructure and attribution limits (Task 14).
+- **Authentication investigation:** correlating failed logons with later successful RDP authentication, building a timeline and distinguishing alert totals from unique events (Task 15).
 - **Phishing triage:** examining a training email's sender identity, recorded SPF/DKIM/DMARC results and HTML lure; extracting defanged indicators and assessing historical VirusTotal findings (Task 13).
 - **Dashboards and alert validation:** two-panel Windows authentication dashboard, a local Wazuh correlation rule and a live alert from controlled failed authentication attempts (Task 12).
 - **Network diagnostics:** Windows ICMP tests and interpretation of incomplete traceroute output (Task 2).
@@ -41,7 +46,9 @@ This repository contains educational work from my own virtual lab, guided TryHac
 - **Packet analysis:** Wireshark capture, DNS/HTTP/IP display filters, packet-layer inspection and Follow TCP Stream (Task 9).
 - **Analyst writing:** separating observations from hypotheses, stating limitations and identifying follow-up and escalation conditions (Tasks 4–5).
 
-Tools evidenced in these tasks include GitHub source-text viewing, VirusTotal report review, Wireshark, Firefox, VirtualBox, Windows CMD, Event Viewer, Linux Bash, NetworkManager, journalctl, grep, head, cat, tail, su, SSH, nano, systemctl and rsyslog. They are learning tools used within the scope described in each task. Malware triage examples, Cyber Kill Chain mapping and ATT&CK concepts are documented as study, not live incident handling.
+Task 16 adds **tabletop incident-response planning**: containment choices, recovery criteria and L1-to-L2 escalation. These are discussed decisions, with no malware execution or response controls applied during the exercise.
+
+Tools evidenced in these tasks include AbuseIPDB, Wazuh Threat Hunting, GitHub source-text viewing, VirusTotal report review, Wireshark, Firefox, VirtualBox, Windows CMD, Event Viewer, Linux Bash, NetworkManager, journalctl, grep, head, cat, tail, su, SSH, nano, systemctl and rsyslog. They are learning tools used within the scope described in each task. Malware triage examples, Cyber Kill Chain mapping and ATT&CK concepts are documented as study, not live incident handling.
 
 ## TryHackMe completion evidence
 
@@ -58,8 +65,12 @@ Tools evidenced in these tasks include GitHub source-text viewing, VirusTotal re
 | Investigating Windows | [05](tasks/task-05-windows-event-logs/README.md) | Task 5 report, page 10: 100%; original room URL not verified in supplied sources |
 | [Traffic Analysis Essentials](https://tryhackme.com/room/trafficanalysisessentials) | [09](tasks/task-09-wireshark-basics/README.md) | Task 9 report, page 5: 100% |
 | [Network Traffic Basics](https://tryhackme.com/room/networktrafficbasics) | [09](tasks/task-09-wireshark-basics/README.md) | Task 9 report, page 5: 100% |
-| [Introduction to SIEM](https://tryhackme.com/room/introtosiem) | [10](tasks/task-10-siem-wazuh/README.md) | Task 10 report, page 5: 100% banner |
+| [Introduction to SIEM](https://tryhackme.com/room/introtosiem) | [10](tasks/task-10-siem-wazuh/README.md), [16](tasks/task-16-incident-response/README.md) | Task 10 report, page 5; Task 16 report, page 4: 100% |
 | [Phishing Analysis Fundamentals](https://tryhackme.com/room/phishingemails1tryoe) | [13](tasks/task-13-phishing-email-analysis/README.md) | Task 13 report, page 8 (E5): Room completed: 100% |
+| [Threat Intelligence Tools](https://tryhackme.com/room/threatinteltools) | [14](tasks/task-14-threat-intelligence-iocs/README.md) | Task 14 report, page 5: 100% |
+| [Intro to Cyber Threat Intel](https://tryhackme.com/room/cyberthreatintel) | [14](tasks/task-14-threat-intelligence-iocs/README.md) | Task 14 report, page 5: 100% |
+| [Investigating Windows](https://tryhackme.com/room/investigatingwindows) | [15](tasks/task-15-incident-detection/README.md) | Task 15 report, page 19: 100%; exact room URL visible |
+| [Juicy Details](https://tryhackme.com/room/juicydetails) | [15](tasks/task-15-incident-detection/README.md) | Task 15 report, page 18: 100% |
 
 Repeated evidence is not counted as a new room completion. Some later Task 4 answers were walkthrough-assisted; completion does not imply independent reproduction of every exercise. This table records historical evidence, not current room availability or access tiers.
 
@@ -72,6 +83,8 @@ For Task 10, the Ubuntu Server VM was reinstalled with Ubuntu 24.04.5 LTS and as
 Task 11 documents the Windows host agent ASUSwin11 (001) collecting Security events. A controlled Event ID 4625 was correlated with Wazuh rule 60122. Three captured searches returned 1, 13 and 7 matching alerts in their respective 24-hour windows; these are alert counts, not counts of unique sign-ins.
 
 Task 12 reuses this Wazuh lab to visualize failed and successful Windows logons and inspect a triggered level-10 correlation alert. The positive test is documented; exact threshold boundaries and notification delivery were not tested.
+
+Task 15 reviews Windows authentication records for source 192.168.56.105 and target ASUSwin11. Task 16 uses the existing Windows endpoint and Ubuntu-hosted Wazuh architecture as the setting for a hypothetical response discussion.
 
 Hands-on exercises took place in my own or authorized training environments. Controlled test events are identified as such. Hypothetical scenarios and illustrative detection signals are explicitly separated from observed events. This repository contains no malware samples or executable attack tooling.
 

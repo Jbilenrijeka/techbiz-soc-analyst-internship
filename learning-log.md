@@ -15,6 +15,9 @@ This is a retrospective summary derived from the included reports, not a daily a
 | 09 | 30 November 2026 | Isolate traffic, inspect HTTP fields and follow a TCP stream; cleartext visibility does not establish compromise | Six photographs; no raw PCAP independently reprocessed |
 | 12 | 8 December 2026 | Convert searches into dashboard panels and distinguish a live correlation alert from synthetic troubleshooting output | Positive test only; no threshold-boundary tests or notification delivery; terminal details are report-based |
 | 13 | Report: 9 December; practical evidence: 8-9 December 2026 | Combine sender, authentication and content findings; interpret historical URL intelligence and distinguish phishing from proven compromise | Five screenshots and guided room completion; no independent full-email parsing, current URL scan or verified downstream payload |
+| 14 | 12 December 2026 | Interpret IP reputation, shared infrastructure and file-hash detections in context | External lookups only; no file execution, local compromise or association between the two indicators |
+| 15 | 14 December 2026 | Correlate failed logons with successful RDP authentication and distinguish alert totals from unique events | Unique failure count and authorization remain unverified; no raw EVTX or post-login evidence |
+| 16 | 16 December 2026 | Distinguish containment, eradication and recovery and prepare an L1-to-L2 handoff | Tabletop decisions only; no response control applied; separate training-completion screenshot |
 
 ## Next documentation steps
 

@@ -41,3 +41,13 @@ Introduction to SIEM completion is supported by historical evidence in Tasks 10 
 The eight-page report and five embedded screenshots document inspection of a public training email, recorded SPF/DKIM/DMARC failures, a financial lure, historical VirusTotal findings and Phishing Analysis Fundamentals at 100% completion. The required room URL is visible in E5. The public sample is separate from the TryHackMe room.
 
 The 3 / 93 detections refer to the displayed 24 October 2026 report. The TinyURL intermediary and reCAPTCHA report header do not establish a final malicious payload or real-user compromise. Original-message parsing, attachment execution, new sandbox detonation and incident response actions are not evidenced. Current assignment acceptance and grading remain unverified. The public PDF removes the student identifier; no live links from the suspicious message were followed during portfolio preparation.
+
+## Tasks 14-16 evidence review - 16 December 2026
+
+| Task | Confirmed report topic | Reviewed evidence | Documentation limit |
+| --- | --- | --- | --- |
+| 14 | Threat Intelligence & IOCs | Five-page report, five figures, AbuseIPDB/VirusTotal lookup captures and two 100% room completions | Historical reputation snapshots; no local execution or link between the two IOCs established |
+| 15 | Incident Detection | Latest 19-page review report, 14 evidence figures, failed/successful logon context and two 100% room completions | Exact failure count requires EventRecordID deduplication; authorization/simulation context unconfirmed; no post-login evidence |
+| 16 | Incident Response Process | Four-page tabletop report with a 100% Introduction to SIEM screenshot | Proposed actions only; no malware execution, containment, eradication or recovery verified |
+
+The report text and embedded screenshots were reviewed. Public copies remove the student identifier from text and footers. No lab activity or current threat-intelligence lookup was performed during portfolio preparation. The expanded assignment cards were not supplied in this publication request; Academy submission, grading and acceptance remain unverified. Internship Task 15 is distinct from the existing Linux privilege-escalation practice Lab 15.

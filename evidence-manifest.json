@@ -89,5 +89,26 @@
     "repository_path": "tasks/task-13-phishing-email-analysis/evidence/report.pdf",
     "sha256": "dca59bc07b373a0a2580fb9a8740f6ef2e01363e281ccf16a0aade1a949081a4",
     "publication_note": "Public copy: student identifier permanently removed from report text and footers. Original supplied report retained separately."
+  },
+  {
+    "task": 14,
+    "original_filename": "Josip_Bilen_Task_14_Threat_Intelligence_IOCs.pdf",
+    "repository_path": "tasks/task-14-threat-intelligence-iocs/evidence/report.pdf",
+    "sha256": "0b138c92ed1ce9cc6547f5ff0d254bcfe93b3410758ef6f6d0def546c9e48107",
+    "publication_note": "Public copy: student identifier permanently removed from report text and footers. Original supplied report retained separately."
+  },
+  {
+    "task": 15,
+    "original_filename": "Task15_Josip_Bilen_Incident_Detection.pdf",
+    "repository_path": "tasks/task-15-incident-detection/evidence/report.pdf",
+    "sha256": "d4461c35c49946cf1865aa99a35b1c86ea0e0c8d4cbacfc97cab941d81e7275f",
+    "publication_note": "Public copy: student identifier permanently removed from report text and footers. Original supplied report retained separately."
+  },
+  {
+    "task": 16,
+    "original_filename": "Josip_Bilen_Task_16_Incident_Response.pdf",
+    "repository_path": "tasks/task-16-incident-response/evidence/report.pdf",
+    "sha256": "033deebcbfede1a01b085baf5f7382e2e8726125b499b044834d7c8ed75462b3",
+    "publication_note": "Public copy: student identifier permanently removed from report text and footers. Original supplied report retained separately."
   }
 ]
