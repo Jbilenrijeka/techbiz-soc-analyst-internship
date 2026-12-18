@@ -51,3 +51,11 @@ The 3 / 93 detections refer to the displayed 24 October 2026 report. The TinyURL
 | 16 | Incident Response Process | Four-page tabletop report with a 100% Introduction to SIEM screenshot | Proposed actions only; no malware execution, containment, eradication or recovery verified |
 
 The report text and embedded screenshots were reviewed. Public copies remove the student identifier from text and footers. No lab activity or current threat-intelligence lookup was performed during portfolio preparation. The expanded assignment cards were not supplied in this publication request; Academy submission, grading and acceptance remain unverified. Internship Task 15 is distinct from the existing Linux privilege-escalation practice Lab 15.
+
+## Task 17 evidence review - 18 December 2026
+
+**Confirmed report topic:** Week 6 Task 17, Hands-on Investigation - VPN Brute Force.
+
+The 12-page report and 18 screenshots document the LetsDefend SOC210/Event 162 investigation, ten matching firewall records, failed authentication activity followed by a successful login, later reputation lookups, case closure and a True Positive outcome with platform score 15 / 100% success. SOC L1 Alert Triage completion is shown at 100%.
+
+The simulation event date is 21 June 2023; investigation and lookup evidence are dated 18 December 2026. The display/raw-log time offset is unresolved. The exact credential-acquisition method, post-login activity and actual containment or account changes are not established. The platform outcome is not generalized to an Academy task grade. The public PDF removes the student identifier; no live incident actions were performed during documentation.

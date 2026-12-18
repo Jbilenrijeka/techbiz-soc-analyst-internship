@@ -110,5 +110,12 @@
     "repository_path": "tasks/task-16-incident-response/evidence/report.pdf",
     "sha256": "033deebcbfede1a01b085baf5f7382e2e8726125b499b044834d7c8ed75462b3",
     "publication_note": "Public copy: student identifier permanently removed from report text and footers. Original supplied report retained separately."
+  },
+  {
+    "task": 17,
+    "original_filename": "Josip_Bilen_Task_17_SOC_Investigation.pdf",
+    "repository_path": "tasks/task-17-vpn-brute-force-investigation/evidence/report.pdf",
+    "sha256": "c1f2130354e89aa42f1caf31b1b1cff6d8681b589120d9cd2fd8b2ddb7246195",
+    "publication_note": "Public copy: student identifier permanently removed. Original supplied report retained separately."
   }
 ]

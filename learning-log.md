@@ -18,6 +18,7 @@ This is a retrospective summary derived from the included reports, not a daily a
 | 14 | 12 December 2026 | Interpret IP reputation, shared infrastructure and file-hash detections in context | External lookups only; no file execution, local compromise or association between the two indicators |
 | 15 | 14 December 2026 | Correlate failed logons with successful RDP authentication and distinguish alert totals from unique events | Unique failure count and authorization remain unverified; no raw EVTX or post-login evidence |
 | 16 | 16 December 2026 | Distinguish containment, eradication and recovery and prepare an L1-to-L2 handoff | Tabletop decisions only; no response control applied; separate training-completion screenshot |
+| 17 | 18 December 2026 | Correlate VPN authentication outcomes and complete a simulated case workflow despite mixed reputation findings | Historical incident; display-time offset unresolved; no real-world containment or credential changes |
 
 ## Next documentation steps
 

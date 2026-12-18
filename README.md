@@ -26,11 +26,13 @@ This repository contains educational work from my own virtual lab, guided TryHac
 | 14 | [Threat Intelligence & IOCs](tasks/task-14-threat-intelligence-iocs/README.md) | Documented from report | IP and file-hash reputation lookups and guided training |
 | 15 | [Incident Detection](tasks/task-15-incident-detection/README.md) | Documented from report | Wazuh authentication-event investigation and guided training |
 | 16 | [Incident Response Process](tasks/task-16-incident-response/README.md) | Documented from report | Tabletop malware-response scenario and guided training |
+| 17 | [Hands-on Investigation - VPN Brute Force](tasks/task-17-vpn-brute-force-investigation/README.md) | Documented from report | Historical LetsDefend simulation, case playbook and guided training |
 
-“Documented from report” means that a source report was reviewed and is included. It does not assert mentor acceptance or completion of every current assignment requirement. Reports for Tasks 1–16 are included. The initial evidence review was prepared on 28 November 2026; Task 9 was added on 30 November 2026, Task 10 on 3 December 2026, Task 11 on 5 December 2026, Task 12 on 8 December 2026, Task 13 on 9 December 2026, and Tasks 14–16 on 16 December 2026.
+“Documented from report” means that a source report was reviewed and is included. It does not assert mentor acceptance or completion of every current assignment requirement. Reports for Tasks 1–17 are included. The initial evidence review was prepared on 28 November 2026; Task 9 was added on 30 November 2026, Task 10 on 3 December 2026, Task 11 on 5 December 2026, Task 12 on 8 December 2026, Task 13 on 9 December 2026, Tasks 14–16 on 16 December 2026, and Task 17 on 18 December 2026.
 
 ## Practical skills supported by the materials
 
+- **Simulated alert investigation:** VPN authentication-log correlation, reputation checks, case notes and a completed LetsDefend investigation playbook (Task 17).
 - **Threat-intelligence review:** IP reputation in AbuseIPDB, file-hash reports in VirusTotal and interpretation of confidence, shared infrastructure and attribution limits (Task 14).
 - **Authentication investigation:** correlating failed logons with later successful RDP authentication, building a timeline and distinguishing alert totals from unique events (Task 15).
 - **Phishing triage:** examining a training email's sender identity, recorded SPF/DKIM/DMARC results and HTML lure; extracting defanged indicators and assessing historical VirusTotal findings (Task 13).
@@ -48,7 +50,7 @@ This repository contains educational work from my own virtual lab, guided TryHac
 
 Task 16 adds **tabletop incident-response planning**: containment choices, recovery criteria and L1-to-L2 escalation. These are discussed decisions, with no malware execution or response controls applied during the exercise.
 
-Tools evidenced in these tasks include AbuseIPDB, Wazuh Threat Hunting, GitHub source-text viewing, VirusTotal report review, Wireshark, Firefox, VirtualBox, Windows CMD, Event Viewer, Linux Bash, NetworkManager, journalctl, grep, head, cat, tail, su, SSH, nano, systemctl and rsyslog. They are learning tools used within the scope described in each task. Malware triage examples, Cyber Kill Chain mapping and ATT&CK concepts are documented as study, not live incident handling.
+Tools evidenced in these tasks include LetsDefend Monitoring, Log Management and Case Management, AbuseIPDB, Wazuh Threat Hunting, GitHub source-text viewing, VirusTotal report review, Wireshark, Firefox, VirtualBox, Windows CMD, Event Viewer, Linux Bash, NetworkManager, journalctl, grep, head, cat, tail, su, SSH, nano, systemctl and rsyslog. They are learning tools used within the scope described in each task. Malware triage examples, Cyber Kill Chain mapping and ATT&CK concepts are documented as study, not live incident handling.
 
 ## TryHackMe completion evidence
 
@@ -71,6 +73,7 @@ Tools evidenced in these tasks include AbuseIPDB, Wazuh Threat Hunting, GitHub s
 | [Intro to Cyber Threat Intel](https://tryhackme.com/room/cyberthreatintel) | [14](tasks/task-14-threat-intelligence-iocs/README.md) | Task 14 report, page 5: 100% |
 | [Investigating Windows](https://tryhackme.com/room/investigatingwindows) | [15](tasks/task-15-incident-detection/README.md) | Task 15 report, page 19: 100%; exact room URL visible |
 | [Juicy Details](https://tryhackme.com/room/juicydetails) | [15](tasks/task-15-incident-detection/README.md) | Task 15 report, page 18: 100% |
+| [SOC L1 Alert Triage](https://tryhackme.com/room/socl1alerttriage) | [17](tasks/task-17-vpn-brute-force-investigation/README.md) | Task 17 report, page 12 (Figure 18): 100% |
 
 Repeated evidence is not counted as a new room completion. Some later Task 4 answers were walkthrough-assisted; completion does not imply independent reproduction of every exercise. This table records historical evidence, not current room availability or access tiers.
 
